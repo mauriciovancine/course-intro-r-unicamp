@@ -483,31 +483,10 @@ Mudanças na empresa RStudio...
 [RStudio](https://www.rstudio.com/)
 :::
 
-## Projeto R (.Rproj)
-
--   Facilita o trabalho em múltiplos ambientes
--   Cada projeto possui seu diretório, documentos e workspace
--   Permite controle de versão (git e GitHub)
-
-![](img/rproject01.png){.absolute width="450" height="400" right="500" top="300"}
-![](img/rproject02.png){.absolute width="450" height="400" right="0" top="300"}
-
-::: footer
-[Foundations of data analysis with R](https://thegraphcourses.org/courses/r-foundations-beta/topics/rstudio-projects/)
-:::
-
 # 
 
 <center>
 <img src="img/code.png" style="width:45%"/>
-</center>
-
-## Projeto R (.Rproj)
-
-Abram o RStudio e criem um projeto dentro de "course-intror"
-
-<center>
-<img src="img/proj_rmd.gif" style="width:90%"/>
 </center>
 
 # Console
