@@ -1005,6 +1005,27 @@ renv::restore()
 - Adicione `renv/` ao `.gitignore`
 - Versionar somento o `renv.lock`
 
+## Sessão do R
+
+Saber as versões do R e dos pacotes:
+
+```{r}
+sessionInfo()
+```
+## Sessão do R
+
+Exportar as informações:
+```{r}
+#| echo: true
+#| eval: false
+capture.output(sessionInfo(), file = "sessionInfo.txt")
+```
+
+```{r}
+#| echo: false
+sessionInfo()
+```
+
 # 4. Documentação clara
 
 ## Documentação no R

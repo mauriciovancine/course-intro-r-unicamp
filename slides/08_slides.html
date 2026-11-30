@@ -1221,6 +1221,80 @@
 <li>Adicione <code>renv/</code> ao <code>.gitignore</code></li>
 <li>Versionar somento o <code>renv.lock</code></li>
 </ul>
+</section>
+<section class="slide level2">
+<h2>Sessão do R</h2>
+<p>Saber as versões do R e dos pacotes:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href=""></a><span class="fu">sessionInfo</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>R version 4.6.2 (2026-10-29)
+Platform: x86_64-pc-linux-gnu
+Running under: Pop!_OS 24.04 LTS
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.0 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.0  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
+ [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    
+ [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 
+ [9] LC_ADDRESS=C               LC_TELEPHONE=C            
+[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       
+
+time zone: America/Sao_Paulo
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.6.2    fastmap_1.2.0     cli_3.6.6         tools_4.6.2      
+ [5] htmltools_0.5.9   otel_0.3.0        rstudioapi_0.19.0 yaml_2.3.12      
+ [9] rmarkdown_2.32    knitr_1.52        jsonlite_2.0.0    xfun_0.62        
+[13] digest_0.6.39     rlang_1.3.0       evaluate_1.0.5   </code></pre>
+</div>
+</div>
+</section>
+<section class="slide level2">
+<h2>Sessão do R</h2>
+<p>Exportar as informações:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href=""></a><span class="fu">capture.output</span>(<span class="fu">sessionInfo</span>(), <span class="at">file =</span> <span class="st">"sessionInfo.txt"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>R version 4.6.2 (2026-10-29)
+Platform: x86_64-pc-linux-gnu
+Running under: Pop!_OS 24.04 LTS
+
+Matrix products: default
+BLAS:   /usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.0 
+LAPACK: /usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.0  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
+ [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    
+ [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 
+ [9] LC_ADDRESS=C               LC_TELEPHONE=C            
+[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       
+
+time zone: America/Sao_Paulo
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.6.2    fastmap_1.2.0     cli_3.6.6         tools_4.6.2      
+ [5] htmltools_0.5.9   otel_0.3.0        rstudioapi_0.19.0 yaml_2.3.12      
+ [9] rmarkdown_2.32    knitr_1.52        jsonlite_2.0.0    xfun_0.62        
+[13] digest_0.6.39     rlang_1.3.0       evaluate_1.0.5   </code></pre>
+</div>
+</div>
 </section></section>
 <section>
 <section class="title-slide slide level1 center">
@@ -1333,7 +1407,7 @@
 </div>
 <p>&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD <img data-src="img/quarto_bash.png" class="quarto-figure quarto-figure-center"> =======</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb13-1"><a href=""></a><span class="ex">quarto</span> help</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb17-1"><a href=""></a><span class="ex">quarto</span> help</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>
 Usage:   quarto
@@ -1535,35 +1609,35 @@ Commands:
 </div><div class="column" style="width:60%;">
 <div style="font-size: 60%;">
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15" data-code-line-numbers="|1-6|8-15|17-29|"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href=""></a><span class="sc">---</span></span>
-<span id="cb15-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Hello, Penguins"</span></span>
-<span id="cb15-3"><a href=""></a>format<span class="sc">:</span> html</span>
-<span id="cb15-4"><a href=""></a>execute<span class="sc">:</span></span>
-<span id="cb15-5"><a href=""></a>  echo<span class="sc">:</span> false</span>
-<span id="cb15-6"><a href=""></a><span class="sc">---</span></span>
-<span id="cb15-7"><a href=""></a></span>
-<span id="cb15-8"><a href=""></a><span class="do">## Meet the penguins</span></span>
-<span id="cb15-9"><a href=""></a></span>
-<span id="cb15-10"><a href=""></a>The __penguins__ data contains size measurements <span class="cf">for</span> </span>
-<span id="cb15-11"><a href=""></a>penguins from three islands <span class="cf">in</span> the Palmer Archipelago, </span>
-<span id="cb15-12"><a href=""></a>Antarctica.</span>
-<span id="cb15-13"><a href=""></a></span>
-<span id="cb15-14"><a href=""></a>The _three_ species of penguins have quite distinct </span>
-<span id="cb15-15"><a href=""></a>distributions of physical <span class="fu">dimensions</span> (<span class="sc">@</span>fig<span class="sc">-</span>penguins).</span>
-<span id="cb15-16"><a href=""></a></span>
-<span id="cb15-17"><a href=""></a><span class="co"># ```{r}</span></span>
-<span id="cb15-18"><a href=""></a><span class="co">#| label: fig-penguins</span></span>
-<span id="cb15-19"><a href=""></a><span class="co">#| fig-cap: "Dimensions of penguins across three species."</span></span>
-<span id="cb15-20"><a href=""></a><span class="co">#| warning: false</span></span>
-<span id="cb15-21"><a href=""></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb15-22"><a href=""></a><span class="fu">library</span>(palmerpenguins)</span>
-<span id="cb15-23"><a href=""></a>penguins <span class="sc">|&gt;</span></span>
-<span id="cb15-24"><a href=""></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> flipper_length_mm, <span class="at">y =</span> bill_length_mm)) <span class="sc">+</span></span>
-<span id="cb15-25"><a href=""></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> species)) <span class="sc">+</span></span>
-<span id="cb15-26"><a href=""></a>  <span class="fu">scale_color_manual</span>(</span>
-<span id="cb15-27"><a href=""></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"darkorange"</span>, <span class="st">"purple"</span>, <span class="st">"cyan4"</span>)) <span class="sc">+</span></span>
-<span id="cb15-28"><a href=""></a>  <span class="fu">theme_minimal</span>()</span>
-<span id="cb15-29"><a href=""></a><span class="co"># ```</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19" data-code-line-numbers="|1-6|8-15|17-29|"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href=""></a><span class="sc">---</span></span>
+<span id="cb19-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Hello, Penguins"</span></span>
+<span id="cb19-3"><a href=""></a>format<span class="sc">:</span> html</span>
+<span id="cb19-4"><a href=""></a>execute<span class="sc">:</span></span>
+<span id="cb19-5"><a href=""></a>  echo<span class="sc">:</span> false</span>
+<span id="cb19-6"><a href=""></a><span class="sc">---</span></span>
+<span id="cb19-7"><a href=""></a></span>
+<span id="cb19-8"><a href=""></a><span class="do">## Meet the penguins</span></span>
+<span id="cb19-9"><a href=""></a></span>
+<span id="cb19-10"><a href=""></a>The __penguins__ data contains size measurements <span class="cf">for</span> </span>
+<span id="cb19-11"><a href=""></a>penguins from three islands <span class="cf">in</span> the Palmer Archipelago, </span>
+<span id="cb19-12"><a href=""></a>Antarctica.</span>
+<span id="cb19-13"><a href=""></a></span>
+<span id="cb19-14"><a href=""></a>The _three_ species of penguins have quite distinct </span>
+<span id="cb19-15"><a href=""></a>distributions of physical <span class="fu">dimensions</span> (<span class="sc">@</span>fig<span class="sc">-</span>penguins).</span>
+<span id="cb19-16"><a href=""></a></span>
+<span id="cb19-17"><a href=""></a><span class="co"># ```{r}</span></span>
+<span id="cb19-18"><a href=""></a><span class="co">#| label: fig-penguins</span></span>
+<span id="cb19-19"><a href=""></a><span class="co">#| fig-cap: "Dimensions of penguins across three species."</span></span>
+<span id="cb19-20"><a href=""></a><span class="co">#| warning: false</span></span>
+<span id="cb19-21"><a href=""></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb19-22"><a href=""></a><span class="fu">library</span>(palmerpenguins)</span>
+<span id="cb19-23"><a href=""></a>penguins <span class="sc">|&gt;</span></span>
+<span id="cb19-24"><a href=""></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> flipper_length_mm, <span class="at">y =</span> bill_length_mm)) <span class="sc">+</span></span>
+<span id="cb19-25"><a href=""></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> species)) <span class="sc">+</span></span>
+<span id="cb19-26"><a href=""></a>  <span class="fu">scale_color_manual</span>(</span>
+<span id="cb19-27"><a href=""></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"darkorange"</span>, <span class="st">"purple"</span>, <span class="st">"cyan4"</span>)) <span class="sc">+</span></span>
+<span id="cb19-28"><a href=""></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb19-29"><a href=""></a><span class="co"># ```</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </div></div>
@@ -1579,33 +1653,33 @@ Commands:
 <div class="column center" style="width:55%;">
 <div style="font-size: 55%;">
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href=""></a><span class="sc">---</span></span>
-<span id="cb16-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Hello, Penguins"</span></span>
-<span id="cb16-3"><a href=""></a>format<span class="sc">:</span> html</span>
-<span id="cb16-4"><a href=""></a>execute<span class="sc">:</span></span>
-<span id="cb16-5"><a href=""></a>  echo<span class="sc">:</span> false</span>
-<span id="cb16-6"><a href=""></a><span class="sc">---</span></span>
-<span id="cb16-7"><a href=""></a></span>
-<span id="cb16-8"><a href=""></a><span class="do">## Meet the penguins</span></span>
-<span id="cb16-9"><a href=""></a></span>
-<span id="cb16-10"><a href=""></a>The __penguins__ data contains size measurements <span class="cf">for</span> </span>
-<span id="cb16-11"><a href=""></a>penguins from three islands <span class="cf">in</span> the Palmer Archipelago, </span>
-<span id="cb16-12"><a href=""></a>Antarctica.</span>
-<span id="cb16-13"><a href=""></a></span>
-<span id="cb16-14"><a href=""></a>The _three_ species of penguins have quite distinct </span>
-<span id="cb16-15"><a href=""></a>distributions of physical <span class="fu">dimensions</span> (<span class="sc">@</span>fig<span class="sc">-</span>penguins).</span>
-<span id="cb16-16"><a href=""></a></span>
-<span id="cb16-17"><a href=""></a><span class="co">#| label: fig-penguins</span></span>
-<span id="cb16-18"><a href=""></a><span class="co">#| fig-cap: "Dimensions of penguins across three species."</span></span>
-<span id="cb16-19"><a href=""></a><span class="co">#| warning: false</span></span>
-<span id="cb16-20"><a href=""></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb16-21"><a href=""></a><span class="fu">library</span>(palmerpenguins)</span>
-<span id="cb16-22"><a href=""></a>penguins <span class="sc">|&gt;</span></span>
-<span id="cb16-23"><a href=""></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> flipper_length_mm, <span class="at">y =</span> bill_length_mm)) <span class="sc">+</span></span>
-<span id="cb16-24"><a href=""></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> species)) <span class="sc">+</span></span>
-<span id="cb16-25"><a href=""></a>  <span class="fu">scale_color_manual</span>(</span>
-<span id="cb16-26"><a href=""></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"darkorange"</span>, <span class="st">"purple"</span>, <span class="st">"cyan4"</span>)) <span class="sc">+</span></span>
-<span id="cb16-27"><a href=""></a>  <span class="fu">theme_minimal</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href=""></a><span class="sc">---</span></span>
+<span id="cb20-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Hello, Penguins"</span></span>
+<span id="cb20-3"><a href=""></a>format<span class="sc">:</span> html</span>
+<span id="cb20-4"><a href=""></a>execute<span class="sc">:</span></span>
+<span id="cb20-5"><a href=""></a>  echo<span class="sc">:</span> false</span>
+<span id="cb20-6"><a href=""></a><span class="sc">---</span></span>
+<span id="cb20-7"><a href=""></a></span>
+<span id="cb20-8"><a href=""></a><span class="do">## Meet the penguins</span></span>
+<span id="cb20-9"><a href=""></a></span>
+<span id="cb20-10"><a href=""></a>The __penguins__ data contains size measurements <span class="cf">for</span> </span>
+<span id="cb20-11"><a href=""></a>penguins from three islands <span class="cf">in</span> the Palmer Archipelago, </span>
+<span id="cb20-12"><a href=""></a>Antarctica.</span>
+<span id="cb20-13"><a href=""></a></span>
+<span id="cb20-14"><a href=""></a>The _three_ species of penguins have quite distinct </span>
+<span id="cb20-15"><a href=""></a>distributions of physical <span class="fu">dimensions</span> (<span class="sc">@</span>fig<span class="sc">-</span>penguins).</span>
+<span id="cb20-16"><a href=""></a></span>
+<span id="cb20-17"><a href=""></a><span class="co">#| label: fig-penguins</span></span>
+<span id="cb20-18"><a href=""></a><span class="co">#| fig-cap: "Dimensions of penguins across three species."</span></span>
+<span id="cb20-19"><a href=""></a><span class="co">#| warning: false</span></span>
+<span id="cb20-20"><a href=""></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb20-21"><a href=""></a><span class="fu">library</span>(palmerpenguins)</span>
+<span id="cb20-22"><a href=""></a>penguins <span class="sc">|&gt;</span></span>
+<span id="cb20-23"><a href=""></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> flipper_length_mm, <span class="at">y =</span> bill_length_mm)) <span class="sc">+</span></span>
+<span id="cb20-24"><a href=""></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> species)) <span class="sc">+</span></span>
+<span id="cb20-25"><a href=""></a>  <span class="fu">scale_color_manual</span>(</span>
+<span id="cb20-26"><a href=""></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"darkorange"</span>, <span class="st">"purple"</span>, <span class="st">"cyan4"</span>)) <span class="sc">+</span></span>
+<span id="cb20-27"><a href=""></a>  <span class="fu">theme_minimal</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </div><div class="column center" style="width:45%;">
@@ -1621,30 +1695,30 @@ Commands:
 <div style="font-size: 60%;">
 <p>HTML</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href=""></a><span class="sc">---</span></span>
-<span id="cb17-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Título"</span></span>
-<span id="cb17-3"><a href=""></a>format<span class="sc">:</span> html</span>
-<span id="cb17-4"><a href=""></a>editor<span class="sc">:</span> visual</span>
-<span id="cb17-5"><a href=""></a><span class="sc">---</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href=""></a><span class="sc">---</span></span>
+<span id="cb21-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Título"</span></span>
+<span id="cb21-3"><a href=""></a>format<span class="sc">:</span> html</span>
+<span id="cb21-4"><a href=""></a>editor<span class="sc">:</span> visual</span>
+<span id="cb21-5"><a href=""></a><span class="sc">---</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Word</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href=""></a><span class="sc">---</span></span>
-<span id="cb18-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Título"</span></span>
-<span id="cb18-3"><a href=""></a>format<span class="sc">:</span> docx</span>
-<span id="cb18-4"><a href=""></a>editor<span class="sc">:</span> visual</span>
-<span id="cb18-5"><a href=""></a><span class="sc">---</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href=""></a><span class="sc">---</span></span>
+<span id="cb22-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Título"</span></span>
+<span id="cb22-3"><a href=""></a>format<span class="sc">:</span> docx</span>
+<span id="cb22-4"><a href=""></a>editor<span class="sc">:</span> visual</span>
+<span id="cb22-5"><a href=""></a><span class="sc">---</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>PDF</p>
 <blockquote>
 <p>Precisa instalar um pacote LaTeX</p>
 </blockquote>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href=""></a><span class="sc">---</span></span>
-<span id="cb19-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Título"</span></span>
-<span id="cb19-3"><a href=""></a>format<span class="sc">:</span> pdf</span>
-<span id="cb19-4"><a href=""></a>editor<span class="sc">:</span> visual</span>
-<span id="cb19-5"><a href=""></a><span class="sc">---</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href=""></a><span class="sc">---</span></span>
+<span id="cb23-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Título"</span></span>
+<span id="cb23-3"><a href=""></a>format<span class="sc">:</span> pdf</span>
+<span id="cb23-4"><a href=""></a>editor<span class="sc">:</span> visual</span>
+<span id="cb23-5"><a href=""></a><span class="sc">---</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 <div class="footer">
@@ -1675,21 +1749,21 @@ Commands:
 <div style="font-size: 70%;">
 <p><br></p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href=""></a><span class="do">### Text formatting</span></span>
-<span id="cb20-2"><a href=""></a><span class="sc">*</span>italic<span class="sc">*</span> <span class="er">**</span>bold<span class="sc">**</span> <span class="er">~~</span>strikeout<span class="sc">~</span><span class="er">~</span> <span class="st">`</span><span class="at">code</span><span class="st">`</span></span>
-<span id="cb20-3"><a href=""></a>superscript<span class="sc">^</span><span class="dv">2</span><span class="sc">^</span> subscript<span class="sc">~</span><span class="dv">2</span><span class="sc">~</span></span>
-<span id="cb20-4"><a href=""></a>[underline]{.underline} [small caps]{.smallcaps}</span>
-<span id="cb20-5"><a href=""></a></span>
-<span id="cb20-6"><a href=""></a><span class="do">### Lists</span></span>
-<span id="cb20-7"><a href=""></a><span class="sc">-</span>   Bulleted list item <span class="dv">1</span></span>
-<span id="cb20-8"><a href=""></a><span class="sc">-</span>   Item <span class="dv">2</span></span>
-<span id="cb20-9"><a href=""></a>    <span class="sc">-</span>   Item <span class="dv">2</span>a</span>
-<span id="cb20-10"><a href=""></a>    <span class="sc">-</span>   Item <span class="dv">2</span>b</span>
-<span id="cb20-11"><a href=""></a><span class="fl">1.</span>  Numbered list item <span class="dv">1</span></span>
-<span id="cb20-12"><a href=""></a><span class="fl">2.</span>  Item <span class="fl">2.</span></span>
-<span id="cb20-13"><a href=""></a></span>
-<span id="cb20-14"><a href=""></a><span class="do">### Equations</span></span>
-<span id="cb20-15"><a href=""></a>inline math<span class="sc">:</span> <span class="er">$</span>E <span class="ot">=</span> mc<span class="sc">^</span>{<span class="dv">2</span>}<span class="sc">$</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href=""></a><span class="do">### Text formatting</span></span>
+<span id="cb24-2"><a href=""></a><span class="sc">*</span>italic<span class="sc">*</span> <span class="er">**</span>bold<span class="sc">**</span> <span class="er">~~</span>strikeout<span class="sc">~</span><span class="er">~</span> <span class="st">`</span><span class="at">code</span><span class="st">`</span></span>
+<span id="cb24-3"><a href=""></a>superscript<span class="sc">^</span><span class="dv">2</span><span class="sc">^</span> subscript<span class="sc">~</span><span class="dv">2</span><span class="sc">~</span></span>
+<span id="cb24-4"><a href=""></a>[underline]{.underline} [small caps]{.smallcaps}</span>
+<span id="cb24-5"><a href=""></a></span>
+<span id="cb24-6"><a href=""></a><span class="do">### Lists</span></span>
+<span id="cb24-7"><a href=""></a><span class="sc">-</span>   Bulleted list item <span class="dv">1</span></span>
+<span id="cb24-8"><a href=""></a><span class="sc">-</span>   Item <span class="dv">2</span></span>
+<span id="cb24-9"><a href=""></a>    <span class="sc">-</span>   Item <span class="dv">2</span>a</span>
+<span id="cb24-10"><a href=""></a>    <span class="sc">-</span>   Item <span class="dv">2</span>b</span>
+<span id="cb24-11"><a href=""></a><span class="fl">1.</span>  Numbered list item <span class="dv">1</span></span>
+<span id="cb24-12"><a href=""></a><span class="fl">2.</span>  Item <span class="fl">2.</span></span>
+<span id="cb24-13"><a href=""></a></span>
+<span id="cb24-14"><a href=""></a><span class="do">### Equations</span></span>
+<span id="cb24-15"><a href=""></a>inline math<span class="sc">:</span> <span class="er">$</span>E <span class="ot">=</span> mc<span class="sc">^</span>{<span class="dv">2</span>}<span class="sc">$</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </div><div class="column">
@@ -1728,22 +1802,22 @@ Commands:
 <div style="font-size: 60%;">
 <p><br><br></p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href=""></a>The _three_ species of penguins have quite distinct </span>
-<span id="cb21-2"><a href=""></a>distributions of physical <span class="fu">dimensions</span> (<span class="sc">@</span>fig<span class="sc">-</span>penguins).</span>
-<span id="cb21-3"><a href=""></a></span>
-<span id="cb21-4"><a href=""></a><span class="st">````</span>{r}</span>
-<span id="cb21-5"><a href=""></a><span class="co">#| label: fig-penguins</span></span>
-<span id="cb21-6"><a href=""></a><span class="co">#| fig-cap: "Dimensions of penguins across three species."</span></span>
-<span id="cb21-7"><a href=""></a><span class="co">#| warning: false</span></span>
-<span id="cb21-8"><a href=""></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb21-9"><a href=""></a><span class="fu">library</span>(palmerpenguins)</span>
-<span id="cb21-10"><a href=""></a>penguins <span class="sc">|&gt;</span></span>
-<span id="cb21-11"><a href=""></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> flipper_length_mm, <span class="at">y =</span> bill_length_mm)) <span class="sc">+</span></span>
-<span id="cb21-12"><a href=""></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> species)) <span class="sc">+</span></span>
-<span id="cb21-13"><a href=""></a>  <span class="fu">scale_color_manual</span>(</span>
-<span id="cb21-14"><a href=""></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"darkorange"</span>, <span class="st">"purple"</span>, <span class="st">"cyan4"</span>)) <span class="sc">+</span></span>
-<span id="cb21-15"><a href=""></a>  <span class="fu">theme_minimal</span>()</span>
-<span id="cb21-16"><a href=""></a><span class="st">````</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href=""></a>The _three_ species of penguins have quite distinct </span>
+<span id="cb25-2"><a href=""></a>distributions of physical <span class="fu">dimensions</span> (<span class="sc">@</span>fig<span class="sc">-</span>penguins).</span>
+<span id="cb25-3"><a href=""></a></span>
+<span id="cb25-4"><a href=""></a><span class="st">````</span>{r}</span>
+<span id="cb25-5"><a href=""></a><span class="co">#| label: fig-penguins</span></span>
+<span id="cb25-6"><a href=""></a><span class="co">#| fig-cap: "Dimensions of penguins across three species."</span></span>
+<span id="cb25-7"><a href=""></a><span class="co">#| warning: false</span></span>
+<span id="cb25-8"><a href=""></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb25-9"><a href=""></a><span class="fu">library</span>(palmerpenguins)</span>
+<span id="cb25-10"><a href=""></a>penguins <span class="sc">|&gt;</span></span>
+<span id="cb25-11"><a href=""></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> flipper_length_mm, <span class="at">y =</span> bill_length_mm)) <span class="sc">+</span></span>
+<span id="cb25-12"><a href=""></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> species)) <span class="sc">+</span></span>
+<span id="cb25-13"><a href=""></a>  <span class="fu">scale_color_manual</span>(</span>
+<span id="cb25-14"><a href=""></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"darkorange"</span>, <span class="st">"purple"</span>, <span class="st">"cyan4"</span>)) <span class="sc">+</span></span>
+<span id="cb25-15"><a href=""></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb25-16"><a href=""></a><span class="st">````</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </div><div class="column" style="width:50%;">
