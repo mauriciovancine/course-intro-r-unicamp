@@ -760,6 +760,52 @@
 </div>
 </section></section>
 <section class="title-slide slide level1 center">
+<h1>E se houver arquivos que eu não quero versionar?</h1>
+
+</section>
+
+<section>
+<section class="title-slide slide level1 center">
+<h1></h1>
+
+<img data-src="img/gitignore.jpg" class="quarto-figure quarto-figure-center r-stretch"></section>
+<section class="slide level2">
+<h2>.gitignore</h2>
+<div style="font-size: 80%;">
+<ul>
+<li><p>Arquivo especial que indica ao git que determinados arquivos ou diretórios devem ser <strong>ignorados</strong> no versionamento</p></li>
+<li><p>Arquivo de texto simples em que <strong>cada linha</strong> especifica um padrão de arquivos ou diretórios a serem ignorados</p></li>
+<li><p>Geralmente colocado no <strong>diretório raiz</strong> de um repositório</p></li>
+<li><p>Atentar para o <strong>ponto</strong>, pois é um arquivo oculto [<code>.gitignore</code>]</p></li>
+</ul>
+</div>
+
+<img data-src="img/gitignore.png" class="quarto-figure quarto-figure-center r-stretch"></section>
+<section class="slide level2">
+<h2>.gitignore</h2>
+
+<img data-src="img/gitignore_file.png" class="quarto-figure quarto-figure-center r-stretch"><div class="footer">
+<p><a href="https://blog.yarsalabs.com/gitignore-file-guide-with-examples/">The .gitignore File - Complete Guide with Examples</a></p>
+</div>
+</section>
+<section class="slide level2">
+<h2>.gitignore</h2>
+<ul>
+<li>Preenchendo com padrões</li>
+</ul>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href=""></a><span class="co"># ignorar arquivos</span></span>
+<span id="cb2-2"><a href=""></a>raster.tif</span>
+<span id="cb2-3"><a href=""></a></span>
+<span id="cb2-4"><a href=""></a><span class="co"># ignorar diretorios</span></span>
+<span id="cb2-5"><a href=""></a>temp<span class="sc">/</span></span>
+<span id="cb2-6"><a href=""></a></span>
+<span id="cb2-7"><a href=""></a><span class="co"># ignorar padrao </span></span>
+<span id="cb2-8"><a href=""></a><span class="er">*</span><span class="fu">.tif</span> (ignorar todos com .tif)</span>
+<span id="cb2-9"><a href=""></a><span class="sc">!</span><span class="fu">.tif</span> (nao ignorar todos com .tif)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section></section>
+<section class="title-slide slide level1 center">
 <h1></h1>
 
 <img data-src="img/git_branches.png" class="quarto-figure quarto-figure-center r-stretch"></section>
@@ -774,39 +820,14 @@
 <ul>
 <li><strong>Branch</strong> (ou ramo) é uma linha paralela de desenvolvimento</li>
 </ul>
-
-<img data-src="img/git_branch.png" class="quarto-figure quarto-figure-center r-stretch"></section>
-<section class="slide level2">
-<h2>Ramificações</h2>
-<ul>
-<li><p><strong>Branch</strong> (ou ramo) é uma linha paralela de desenvolvimento</p></li>
-<li><p>Funções:</p>
-<ul>
-<li>Separar novas funcionalidades</li>
-<li>Isolar correções de bugs</li>
-<li>Trabalhar em paralelo com segurança</li>
-<li>Facilitar a colaboração em equipe</li>
-<li>Testes sem arriscar o código principal (<code>main</code> ou <code>master</code>)</li>
-</ul></li>
-</ul>
-</section>
-<section class="slide level2">
-<h2>Ramificações</h2>
-<p><strong>Importante!</strong></p>
-<div style="font-size: 90%;">
-<ul>
-<li>Criar uma branch significa criar um <strong>novo ponteiro</strong> que pode evoluir independentemente</li>
-<li>Os arquivos locais <strong>permanecem os mesmos</strong>; apenas o histórico e o ponteiro mudam</li>
-<li>Apenas <strong>arquivos versionados</strong> (<code>git add</code> e <code>git commit</code>) fazem parte da branch</li>
-<li>Uma branch é como um <strong>marcador de página</strong>: você não copia o livro, apenas marca onde continuar</li>
-</ul>
-</div>
-</section>
-<section class="slide level2">
-<h2>Ramificações</h2>
+<p><img data-src="img/git_branch.png" class="quarto-figure quarto-figure-center"> ## Ramificações</p>
 <p><code>git merge</code>: mescla as branches em uma única branch</p>
-
-<img data-src="img/git_merge.png" class="quarto-figure quarto-figure-center r-stretch"></section></section>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="img/git_merge.png" class="quarto-figure quarto-figure-center"></p>
+</figure>
+</div>
+</section></section>
 <section class="title-slide slide level1 center">
 <h1>CUIDADO!</h1>
 
@@ -947,11 +968,6 @@
 
 <img data-src="img/gif_bugcat_sad.gif" class="quarto-figure quarto-figure-center r-stretch"></section>
 
-<section class="title-slide slide level1 center">
-<h1></h1>
-
-<img data-src="img/general_superior_recreio.jpeg" class="quarto-figure quarto-figure-center r-stretch"></section>
-
 <section>
 <section class="title-slide slide level1 center">
 <h1>3. Gerenciamento de dependências</h1>
@@ -978,8 +994,8 @@
 <li><em>Pacote</em>: coleção de funções, documentação, dados e testes</li>
 </ul>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href=""></a><span class="co"># bibliotecas</span></span>
-<span id="cb2-2"><a href=""></a><span class="fu">.libPaths</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href=""></a><span class="co"># bibliotecas</span></span>
+<span id="cb3-2"><a href=""></a><span class="fu">.libPaths</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] "/home/mude/R/x86_64-pc-linux-gnu-library/4.6"
 [2] "/usr/local/lib/R/site-library"               
@@ -988,12 +1004,12 @@
 </div>
 </div>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href=""></a><span class="co"># pacotes</span></span>
-<span id="cb4-2"><a href=""></a><span class="fu">find.package</span>(<span class="st">"base"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href=""></a><span class="co"># pacotes</span></span>
+<span id="cb5-2"><a href=""></a><span class="fu">find.package</span>(<span class="st">"base"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] "/usr/lib/R/library/base"</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href=""></a><span class="fu">find.package</span>(<span class="st">"renv"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href=""></a><span class="fu">find.package</span>(<span class="st">"renv"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] "/home/mude/R/x86_64-pc-linux-gnu-library/4.6/renv"</code></pre>
 </div>
@@ -1018,8 +1034,8 @@
 <li>Armazena versões dos pacotes em <code>renv.lock</code></li>
 </ul>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href=""></a><span class="fu">install.packages</span>(<span class="st">"renv"</span>)</span>
-<span id="cb8-2"><a href=""></a><span class="fu">library</span>(renv)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href=""></a><span class="fu">install.packages</span>(<span class="st">"renv"</span>)</span>
+<span id="cb9-2"><a href=""></a><span class="fu">library</span>(renv)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <center>
 <img src="img/package_renv.svg" style="width:20%">
@@ -1160,20 +1176,20 @@
 <div class="columns">
 <div class="column" style="width:60%;">
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href=""></a><span class="co"># Inicializar ambiente renv</span></span>
-<span id="cb10-2"><a href=""></a>renv<span class="sc">::</span><span class="fu">init</span>()</span>
-<span id="cb10-3"><a href=""></a></span>
-<span id="cb10-4"><a href=""></a><span class="co"># Verificar o estado atual dos pacotes</span></span>
-<span id="cb10-5"><a href=""></a>renv<span class="sc">::</span><span class="fu">status</span>()</span>
-<span id="cb10-6"><a href=""></a></span>
-<span id="cb10-7"><a href=""></a><span class="co"># Instalar pacotes usando o renv</span></span>
-<span id="cb10-8"><a href=""></a>renv<span class="sc">::</span><span class="fu">install</span>(<span class="st">"tidyverse"</span>)</span>
-<span id="cb10-9"><a href=""></a></span>
-<span id="cb10-10"><a href=""></a><span class="co"># Registrar estado atual dos pacotes</span></span>
-<span id="cb10-11"><a href=""></a>renv<span class="sc">::</span><span class="fu">snapshot</span>()</span>
-<span id="cb10-12"><a href=""></a></span>
-<span id="cb10-13"><a href=""></a><span class="co"># Restaurar ambiente em outra máquina</span></span>
-<span id="cb10-14"><a href=""></a>renv<span class="sc">::</span><span class="fu">restore</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href=""></a><span class="co"># Inicializar ambiente renv</span></span>
+<span id="cb11-2"><a href=""></a>renv<span class="sc">::</span><span class="fu">init</span>()</span>
+<span id="cb11-3"><a href=""></a></span>
+<span id="cb11-4"><a href=""></a><span class="co"># Verificar o estado atual dos pacotes</span></span>
+<span id="cb11-5"><a href=""></a>renv<span class="sc">::</span><span class="fu">status</span>()</span>
+<span id="cb11-6"><a href=""></a></span>
+<span id="cb11-7"><a href=""></a><span class="co"># Instalar pacotes usando o renv</span></span>
+<span id="cb11-8"><a href=""></a>renv<span class="sc">::</span><span class="fu">install</span>(<span class="st">"tidyverse"</span>)</span>
+<span id="cb11-9"><a href=""></a></span>
+<span id="cb11-10"><a href=""></a><span class="co"># Registrar estado atual dos pacotes</span></span>
+<span id="cb11-11"><a href=""></a>renv<span class="sc">::</span><span class="fu">snapshot</span>()</span>
+<span id="cb11-12"><a href=""></a></span>
+<span id="cb11-13"><a href=""></a><span class="co"># Restaurar ambiente em outra máquina</span></span>
+<span id="cb11-14"><a href=""></a>renv<span class="sc">::</span><span class="fu">restore</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div><div class="column" style="width:40%;">
 <center>
@@ -1193,8 +1209,8 @@
 <li>Todos os pacotes no arquivo <code>renv.lock</code> serão instalados na biblioteca do projeto</li>
 </ul>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href=""></a><span class="co"># Restaurar ambiente em outra máquina</span></span>
-<span id="cb11-2"><a href=""></a>renv<span class="sc">::</span><span class="fu">restore</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href=""></a><span class="co"># Restaurar ambiente em outra máquina</span></span>
+<span id="cb12-2"><a href=""></a>renv<span class="sc">::</span><span class="fu">restore</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
 <section class="slide level2">
@@ -1317,7 +1333,7 @@
 </div>
 <p>&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD <img data-src="img/quarto_bash.png" class="quarto-figure quarto-figure-center"> =======</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb12-1"><a href=""></a><span class="ex">quarto</span> help</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode numberSource bash number-lines code-with-copy"><code class="sourceCode bash"><span id="cb13-1"><a href=""></a><span class="ex">quarto</span> help</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>
 Usage:   quarto
@@ -1519,51 +1535,7 @@ Commands:
 </div><div class="column" style="width:60%;">
 <div style="font-size: 60%;">
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14" data-code-line-numbers="|1-6|8-15|17-29|"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href=""></a><span class="sc">---</span></span>
-<span id="cb14-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Hello, Penguins"</span></span>
-<span id="cb14-3"><a href=""></a>format<span class="sc">:</span> html</span>
-<span id="cb14-4"><a href=""></a>execute<span class="sc">:</span></span>
-<span id="cb14-5"><a href=""></a>  echo<span class="sc">:</span> false</span>
-<span id="cb14-6"><a href=""></a><span class="sc">---</span></span>
-<span id="cb14-7"><a href=""></a></span>
-<span id="cb14-8"><a href=""></a><span class="do">## Meet the penguins</span></span>
-<span id="cb14-9"><a href=""></a></span>
-<span id="cb14-10"><a href=""></a>The __penguins__ data contains size measurements <span class="cf">for</span> </span>
-<span id="cb14-11"><a href=""></a>penguins from three islands <span class="cf">in</span> the Palmer Archipelago, </span>
-<span id="cb14-12"><a href=""></a>Antarctica.</span>
-<span id="cb14-13"><a href=""></a></span>
-<span id="cb14-14"><a href=""></a>The _three_ species of penguins have quite distinct </span>
-<span id="cb14-15"><a href=""></a>distributions of physical <span class="fu">dimensions</span> (<span class="sc">@</span>fig<span class="sc">-</span>penguins).</span>
-<span id="cb14-16"><a href=""></a></span>
-<span id="cb14-17"><a href=""></a><span class="co"># ```{r}</span></span>
-<span id="cb14-18"><a href=""></a><span class="co">#| label: fig-penguins</span></span>
-<span id="cb14-19"><a href=""></a><span class="co">#| fig-cap: "Dimensions of penguins across three species."</span></span>
-<span id="cb14-20"><a href=""></a><span class="co">#| warning: false</span></span>
-<span id="cb14-21"><a href=""></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb14-22"><a href=""></a><span class="fu">library</span>(palmerpenguins)</span>
-<span id="cb14-23"><a href=""></a>penguins <span class="sc">|&gt;</span></span>
-<span id="cb14-24"><a href=""></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> flipper_length_mm, <span class="at">y =</span> bill_length_mm)) <span class="sc">+</span></span>
-<span id="cb14-25"><a href=""></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> species)) <span class="sc">+</span></span>
-<span id="cb14-26"><a href=""></a>  <span class="fu">scale_color_manual</span>(</span>
-<span id="cb14-27"><a href=""></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"darkorange"</span>, <span class="st">"purple"</span>, <span class="st">"cyan4"</span>)) <span class="sc">+</span></span>
-<span id="cb14-28"><a href=""></a>  <span class="fu">theme_minimal</span>()</span>
-<span id="cb14-29"><a href=""></a><span class="co"># ```</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
-</div>
-</div>
-</div></div>
-<div class="footer">
-<p><a href="https://rdatatoolbox.github.io/">Reproducible Research in Computational Ecology</a>, <a href="https://rladies-sp.org/posts/2023-02-tutorial-quarto/#o-primeiro-passo">E aí, vamos falar de Quarto?</a></p>
-</div>
-</section>
-<section class="slide level2">
-<h2>Quarto</h2>
-<p><strong>Arquivo <code>Quarto</code> (.qmd) - Anatomia</strong></p>
-<p><br></p>
-<div class="columns">
-<div class="column center" style="width:55%;">
-<div style="font-size: 55%;">
-<div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href=""></a><span class="sc">---</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15" data-code-line-numbers="|1-6|8-15|17-29|"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href=""></a><span class="sc">---</span></span>
 <span id="cb15-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Hello, Penguins"</span></span>
 <span id="cb15-3"><a href=""></a>format<span class="sc">:</span> html</span>
 <span id="cb15-4"><a href=""></a>execute<span class="sc">:</span></span>
@@ -1579,17 +1551,61 @@ Commands:
 <span id="cb15-14"><a href=""></a>The _three_ species of penguins have quite distinct </span>
 <span id="cb15-15"><a href=""></a>distributions of physical <span class="fu">dimensions</span> (<span class="sc">@</span>fig<span class="sc">-</span>penguins).</span>
 <span id="cb15-16"><a href=""></a></span>
-<span id="cb15-17"><a href=""></a><span class="co">#| label: fig-penguins</span></span>
-<span id="cb15-18"><a href=""></a><span class="co">#| fig-cap: "Dimensions of penguins across three species."</span></span>
-<span id="cb15-19"><a href=""></a><span class="co">#| warning: false</span></span>
-<span id="cb15-20"><a href=""></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb15-21"><a href=""></a><span class="fu">library</span>(palmerpenguins)</span>
-<span id="cb15-22"><a href=""></a>penguins <span class="sc">|&gt;</span></span>
-<span id="cb15-23"><a href=""></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> flipper_length_mm, <span class="at">y =</span> bill_length_mm)) <span class="sc">+</span></span>
-<span id="cb15-24"><a href=""></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> species)) <span class="sc">+</span></span>
-<span id="cb15-25"><a href=""></a>  <span class="fu">scale_color_manual</span>(</span>
-<span id="cb15-26"><a href=""></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"darkorange"</span>, <span class="st">"purple"</span>, <span class="st">"cyan4"</span>)) <span class="sc">+</span></span>
-<span id="cb15-27"><a href=""></a>  <span class="fu">theme_minimal</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb15-17"><a href=""></a><span class="co"># ```{r}</span></span>
+<span id="cb15-18"><a href=""></a><span class="co">#| label: fig-penguins</span></span>
+<span id="cb15-19"><a href=""></a><span class="co">#| fig-cap: "Dimensions of penguins across three species."</span></span>
+<span id="cb15-20"><a href=""></a><span class="co">#| warning: false</span></span>
+<span id="cb15-21"><a href=""></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb15-22"><a href=""></a><span class="fu">library</span>(palmerpenguins)</span>
+<span id="cb15-23"><a href=""></a>penguins <span class="sc">|&gt;</span></span>
+<span id="cb15-24"><a href=""></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> flipper_length_mm, <span class="at">y =</span> bill_length_mm)) <span class="sc">+</span></span>
+<span id="cb15-25"><a href=""></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> species)) <span class="sc">+</span></span>
+<span id="cb15-26"><a href=""></a>  <span class="fu">scale_color_manual</span>(</span>
+<span id="cb15-27"><a href=""></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"darkorange"</span>, <span class="st">"purple"</span>, <span class="st">"cyan4"</span>)) <span class="sc">+</span></span>
+<span id="cb15-28"><a href=""></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb15-29"><a href=""></a><span class="co"># ```</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</div></div>
+<div class="footer">
+<p><a href="https://rdatatoolbox.github.io/">Reproducible Research in Computational Ecology</a>, <a href="https://rladies-sp.org/posts/2023-02-tutorial-quarto/#o-primeiro-passo">E aí, vamos falar de Quarto?</a></p>
+</div>
+</section>
+<section class="slide level2">
+<h2>Quarto</h2>
+<p><strong>Arquivo <code>Quarto</code> (.qmd) - Anatomia</strong></p>
+<p><br></p>
+<div class="columns">
+<div class="column center" style="width:55%;">
+<div style="font-size: 55%;">
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href=""></a><span class="sc">---</span></span>
+<span id="cb16-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Hello, Penguins"</span></span>
+<span id="cb16-3"><a href=""></a>format<span class="sc">:</span> html</span>
+<span id="cb16-4"><a href=""></a>execute<span class="sc">:</span></span>
+<span id="cb16-5"><a href=""></a>  echo<span class="sc">:</span> false</span>
+<span id="cb16-6"><a href=""></a><span class="sc">---</span></span>
+<span id="cb16-7"><a href=""></a></span>
+<span id="cb16-8"><a href=""></a><span class="do">## Meet the penguins</span></span>
+<span id="cb16-9"><a href=""></a></span>
+<span id="cb16-10"><a href=""></a>The __penguins__ data contains size measurements <span class="cf">for</span> </span>
+<span id="cb16-11"><a href=""></a>penguins from three islands <span class="cf">in</span> the Palmer Archipelago, </span>
+<span id="cb16-12"><a href=""></a>Antarctica.</span>
+<span id="cb16-13"><a href=""></a></span>
+<span id="cb16-14"><a href=""></a>The _three_ species of penguins have quite distinct </span>
+<span id="cb16-15"><a href=""></a>distributions of physical <span class="fu">dimensions</span> (<span class="sc">@</span>fig<span class="sc">-</span>penguins).</span>
+<span id="cb16-16"><a href=""></a></span>
+<span id="cb16-17"><a href=""></a><span class="co">#| label: fig-penguins</span></span>
+<span id="cb16-18"><a href=""></a><span class="co">#| fig-cap: "Dimensions of penguins across three species."</span></span>
+<span id="cb16-19"><a href=""></a><span class="co">#| warning: false</span></span>
+<span id="cb16-20"><a href=""></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb16-21"><a href=""></a><span class="fu">library</span>(palmerpenguins)</span>
+<span id="cb16-22"><a href=""></a>penguins <span class="sc">|&gt;</span></span>
+<span id="cb16-23"><a href=""></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> flipper_length_mm, <span class="at">y =</span> bill_length_mm)) <span class="sc">+</span></span>
+<span id="cb16-24"><a href=""></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> species)) <span class="sc">+</span></span>
+<span id="cb16-25"><a href=""></a>  <span class="fu">scale_color_manual</span>(</span>
+<span id="cb16-26"><a href=""></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"darkorange"</span>, <span class="st">"purple"</span>, <span class="st">"cyan4"</span>)) <span class="sc">+</span></span>
+<span id="cb16-27"><a href=""></a>  <span class="fu">theme_minimal</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </div><div class="column center" style="width:45%;">
@@ -1605,30 +1621,30 @@ Commands:
 <div style="font-size: 60%;">
 <p>HTML</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href=""></a><span class="sc">---</span></span>
-<span id="cb16-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Título"</span></span>
-<span id="cb16-3"><a href=""></a>format<span class="sc">:</span> html</span>
-<span id="cb16-4"><a href=""></a>editor<span class="sc">:</span> visual</span>
-<span id="cb16-5"><a href=""></a><span class="sc">---</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href=""></a><span class="sc">---</span></span>
+<span id="cb17-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Título"</span></span>
+<span id="cb17-3"><a href=""></a>format<span class="sc">:</span> html</span>
+<span id="cb17-4"><a href=""></a>editor<span class="sc">:</span> visual</span>
+<span id="cb17-5"><a href=""></a><span class="sc">---</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>Word</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href=""></a><span class="sc">---</span></span>
-<span id="cb17-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Título"</span></span>
-<span id="cb17-3"><a href=""></a>format<span class="sc">:</span> docx</span>
-<span id="cb17-4"><a href=""></a>editor<span class="sc">:</span> visual</span>
-<span id="cb17-5"><a href=""></a><span class="sc">---</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href=""></a><span class="sc">---</span></span>
+<span id="cb18-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Título"</span></span>
+<span id="cb18-3"><a href=""></a>format<span class="sc">:</span> docx</span>
+<span id="cb18-4"><a href=""></a>editor<span class="sc">:</span> visual</span>
+<span id="cb18-5"><a href=""></a><span class="sc">---</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>PDF</p>
 <blockquote>
 <p>Precisa instalar um pacote LaTeX</p>
 </blockquote>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href=""></a><span class="sc">---</span></span>
-<span id="cb18-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Título"</span></span>
-<span id="cb18-3"><a href=""></a>format<span class="sc">:</span> pdf</span>
-<span id="cb18-4"><a href=""></a>editor<span class="sc">:</span> visual</span>
-<span id="cb18-5"><a href=""></a><span class="sc">---</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href=""></a><span class="sc">---</span></span>
+<span id="cb19-2"><a href=""></a>title<span class="sc">:</span> <span class="st">"Título"</span></span>
+<span id="cb19-3"><a href=""></a>format<span class="sc">:</span> pdf</span>
+<span id="cb19-4"><a href=""></a>editor<span class="sc">:</span> visual</span>
+<span id="cb19-5"><a href=""></a><span class="sc">---</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 <div class="footer">
@@ -1659,21 +1675,21 @@ Commands:
 <div style="font-size: 70%;">
 <p><br></p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href=""></a><span class="do">### Text formatting</span></span>
-<span id="cb19-2"><a href=""></a><span class="sc">*</span>italic<span class="sc">*</span> <span class="er">**</span>bold<span class="sc">**</span> <span class="er">~~</span>strikeout<span class="sc">~</span><span class="er">~</span> <span class="st">`</span><span class="at">code</span><span class="st">`</span></span>
-<span id="cb19-3"><a href=""></a>superscript<span class="sc">^</span><span class="dv">2</span><span class="sc">^</span> subscript<span class="sc">~</span><span class="dv">2</span><span class="sc">~</span></span>
-<span id="cb19-4"><a href=""></a>[underline]{.underline} [small caps]{.smallcaps}</span>
-<span id="cb19-5"><a href=""></a></span>
-<span id="cb19-6"><a href=""></a><span class="do">### Lists</span></span>
-<span id="cb19-7"><a href=""></a><span class="sc">-</span>   Bulleted list item <span class="dv">1</span></span>
-<span id="cb19-8"><a href=""></a><span class="sc">-</span>   Item <span class="dv">2</span></span>
-<span id="cb19-9"><a href=""></a>    <span class="sc">-</span>   Item <span class="dv">2</span>a</span>
-<span id="cb19-10"><a href=""></a>    <span class="sc">-</span>   Item <span class="dv">2</span>b</span>
-<span id="cb19-11"><a href=""></a><span class="fl">1.</span>  Numbered list item <span class="dv">1</span></span>
-<span id="cb19-12"><a href=""></a><span class="fl">2.</span>  Item <span class="fl">2.</span></span>
-<span id="cb19-13"><a href=""></a></span>
-<span id="cb19-14"><a href=""></a><span class="do">### Equations</span></span>
-<span id="cb19-15"><a href=""></a>inline math<span class="sc">:</span> <span class="er">$</span>E <span class="ot">=</span> mc<span class="sc">^</span>{<span class="dv">2</span>}<span class="sc">$</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href=""></a><span class="do">### Text formatting</span></span>
+<span id="cb20-2"><a href=""></a><span class="sc">*</span>italic<span class="sc">*</span> <span class="er">**</span>bold<span class="sc">**</span> <span class="er">~~</span>strikeout<span class="sc">~</span><span class="er">~</span> <span class="st">`</span><span class="at">code</span><span class="st">`</span></span>
+<span id="cb20-3"><a href=""></a>superscript<span class="sc">^</span><span class="dv">2</span><span class="sc">^</span> subscript<span class="sc">~</span><span class="dv">2</span><span class="sc">~</span></span>
+<span id="cb20-4"><a href=""></a>[underline]{.underline} [small caps]{.smallcaps}</span>
+<span id="cb20-5"><a href=""></a></span>
+<span id="cb20-6"><a href=""></a><span class="do">### Lists</span></span>
+<span id="cb20-7"><a href=""></a><span class="sc">-</span>   Bulleted list item <span class="dv">1</span></span>
+<span id="cb20-8"><a href=""></a><span class="sc">-</span>   Item <span class="dv">2</span></span>
+<span id="cb20-9"><a href=""></a>    <span class="sc">-</span>   Item <span class="dv">2</span>a</span>
+<span id="cb20-10"><a href=""></a>    <span class="sc">-</span>   Item <span class="dv">2</span>b</span>
+<span id="cb20-11"><a href=""></a><span class="fl">1.</span>  Numbered list item <span class="dv">1</span></span>
+<span id="cb20-12"><a href=""></a><span class="fl">2.</span>  Item <span class="fl">2.</span></span>
+<span id="cb20-13"><a href=""></a></span>
+<span id="cb20-14"><a href=""></a><span class="do">### Equations</span></span>
+<span id="cb20-15"><a href=""></a>inline math<span class="sc">:</span> <span class="er">$</span>E <span class="ot">=</span> mc<span class="sc">^</span>{<span class="dv">2</span>}<span class="sc">$</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </div><div class="column">
@@ -1712,22 +1728,22 @@ Commands:
 <div style="font-size: 60%;">
 <p><br><br></p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href=""></a>The _three_ species of penguins have quite distinct </span>
-<span id="cb20-2"><a href=""></a>distributions of physical <span class="fu">dimensions</span> (<span class="sc">@</span>fig<span class="sc">-</span>penguins).</span>
-<span id="cb20-3"><a href=""></a></span>
-<span id="cb20-4"><a href=""></a><span class="st">````</span>{r}</span>
-<span id="cb20-5"><a href=""></a><span class="co">#| label: fig-penguins</span></span>
-<span id="cb20-6"><a href=""></a><span class="co">#| fig-cap: "Dimensions of penguins across three species."</span></span>
-<span id="cb20-7"><a href=""></a><span class="co">#| warning: false</span></span>
-<span id="cb20-8"><a href=""></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb20-9"><a href=""></a><span class="fu">library</span>(palmerpenguins)</span>
-<span id="cb20-10"><a href=""></a>penguins <span class="sc">|&gt;</span></span>
-<span id="cb20-11"><a href=""></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> flipper_length_mm, <span class="at">y =</span> bill_length_mm)) <span class="sc">+</span></span>
-<span id="cb20-12"><a href=""></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> species)) <span class="sc">+</span></span>
-<span id="cb20-13"><a href=""></a>  <span class="fu">scale_color_manual</span>(</span>
-<span id="cb20-14"><a href=""></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"darkorange"</span>, <span class="st">"purple"</span>, <span class="st">"cyan4"</span>)) <span class="sc">+</span></span>
-<span id="cb20-15"><a href=""></a>  <span class="fu">theme_minimal</span>()</span>
-<span id="cb20-16"><a href=""></a><span class="st">````</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href=""></a>The _three_ species of penguins have quite distinct </span>
+<span id="cb21-2"><a href=""></a>distributions of physical <span class="fu">dimensions</span> (<span class="sc">@</span>fig<span class="sc">-</span>penguins).</span>
+<span id="cb21-3"><a href=""></a></span>
+<span id="cb21-4"><a href=""></a><span class="st">````</span>{r}</span>
+<span id="cb21-5"><a href=""></a><span class="co">#| label: fig-penguins</span></span>
+<span id="cb21-6"><a href=""></a><span class="co">#| fig-cap: "Dimensions of penguins across three species."</span></span>
+<span id="cb21-7"><a href=""></a><span class="co">#| warning: false</span></span>
+<span id="cb21-8"><a href=""></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb21-9"><a href=""></a><span class="fu">library</span>(palmerpenguins)</span>
+<span id="cb21-10"><a href=""></a>penguins <span class="sc">|&gt;</span></span>
+<span id="cb21-11"><a href=""></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x =</span> flipper_length_mm, <span class="at">y =</span> bill_length_mm)) <span class="sc">+</span></span>
+<span id="cb21-12"><a href=""></a>  <span class="fu">geom_point</span>(<span class="fu">aes</span>(<span class="at">color =</span> species)) <span class="sc">+</span></span>
+<span id="cb21-13"><a href=""></a>  <span class="fu">scale_color_manual</span>(</span>
+<span id="cb21-14"><a href=""></a>    <span class="at">values =</span> <span class="fu">c</span>(<span class="st">"darkorange"</span>, <span class="st">"purple"</span>, <span class="st">"cyan4"</span>)) <span class="sc">+</span></span>
+<span id="cb21-15"><a href=""></a>  <span class="fu">theme_minimal</span>()</span>
+<span id="cb21-16"><a href=""></a><span class="st">````</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 </div><div class="column" style="width:50%;">

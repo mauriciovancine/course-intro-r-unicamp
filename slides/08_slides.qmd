@@ -603,6 +603,48 @@ Artwork by [@allison_horst](https://x.com/allison_horst)
 [3 dicas práticas para um bom commit](https://medium.com/@rafaelnai/3-dicas-pr%C3%A1ticas-para-um-bom-commit-673da001e1d1)
 :::
 
+# E se houver arquivos que eu não quero versionar?
+
+# 
+![](img/gitignore.jpg){fig-align='center'}
+
+## .gitignore
+
+::: {style="font-size: 80%;"}
+- Arquivo especial que indica ao git que determinados arquivos ou diretórios devem ser **ignorados** no versionamento
+
+- Arquivo de texto simples em que **cada linha** especifica um padrão de arquivos ou diretórios a serem ignorados
+
+- Geralmente colocado no **diretório raiz** de um repositório
+
+- Atentar para o **ponto**, pois é um arquivo oculto [`.gitignore`]
+:::
+
+![](img/gitignore.png){fig-align='center'}
+
+## .gitignore
+
+![](img/gitignore_file.png){fig-align='center'}
+
+::: footer
+[The .gitignore File - Complete Guide with Examples](https://blog.yarsalabs.com/gitignore-file-guide-with-examples/)
+:::
+
+## .gitignore
+
+- Preenchendo com padrões
+```{r eval=FALSE}
+# ignorar arquivos
+raster.tif
+
+# ignorar diretorios
+temp/
+
+# ignorar padrao 
+*.tif (ignorar todos com .tif)
+!.tif (nao ignorar todos com .tif)
+```
+
 # 
 ![](img/git_branches.png){fig-align='center'}
 
@@ -613,29 +655,6 @@ Artwork by [@allison_horst](https://x.com/allison_horst)
 - **Branch** (ou ramo) é uma linha paralela de desenvolvimento
 
 ![](img/git_branch.png){fig-align='center'}
-
-## Ramificações
-
-- **Branch** (ou ramo) é uma linha paralela de desenvolvimento
-
-- Funções:
-  - Separar novas funcionalidades
-  - Isolar correções de bugs
-  - Trabalhar em paralelo com segurança
-  - Facilitar a colaboração em equipe
-  - Testes sem arriscar o código principal (`main` ou `master`)
-
-## Ramificações
-
-**Importante!**
-
-::: {style="font-size: 90%;"}
-- Criar uma branch significa criar um **novo ponteiro** que pode evoluir independentemente
-- Os arquivos locais **permanecem os mesmos**; apenas o histórico e o ponteiro mudam
-- Apenas **arquivos versionados** (`git add` e `git commit`) fazem parte da branch
-- Uma branch é como um **marcador de página**: você não copia o livro, apenas marca onde continuar
-:::
-
 ## Ramificações
 
 `git merge`: mescla as branches em uma única branch
@@ -778,9 +797,6 @@ Agradecimento à [Beatriz Milz](https://beatrizmilz.com/) pelas figuras ~~surrup
 
 #
 ![](img/gif_bugcat_sad.gif){fig-align='center'}
-
-#
-![](img/general_superior_recreio.jpeg){fig-align='center'}
 
 # 3. Gerenciamento de dependências
 
