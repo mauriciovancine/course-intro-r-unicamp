@@ -632,7 +632,7 @@ Artwork by [@allison_horst](https://x.com/allison_horst)
 
 ## .gitignore
 
-- Preenchendo com padrões
+Preenchendo com padrões
 ```{r eval=FALSE}
 # ignorar arquivos
 raster.tif
@@ -960,10 +960,8 @@ library(renv)
 # Inicializar ambiente renv
 renv::init()
 
-# Verificar o estado atual dos pacotes
-renv::status()
-
-# Instalar pacotes usando o renv
+# Instalar pacotes ou instalar usando o renv
+install.packages("tidyverse")
 renv::install("tidyverse")
 
 # Registrar estado atual dos pacotes
@@ -1145,13 +1143,7 @@ Artwork by [@allison_horst](https://x.com/allison_horst)
 - Sintaxe:
 :::
 
-<<<<<<< HEAD
 ![](img/quarto_bash.png){fig-align='center'}
-=======
-```{bash}
-quarto help
-```
->>>>>>> 1bb58e513798558e408afa0ec5bb31cbbaa4ea45
 
 ## Quarto
 
